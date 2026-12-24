@@ -1,0 +1,12 @@
+[
+  {"question": "What is the HbA1c level?", "relevant_chunks": ["chunk_0"]},
+  {"question": "What is the fasting glucose?", "relevant_chunks": ["chunk_0"]},
+  {"question": "What is the HOMA-IR value?", "relevant_chunks": ["chunk_0"]},
+  {"question": "What is the patient name?", "relevant_chunks": ["chunk_0"]},
+  {"question": "What is the patient age?", "relevant_chunks": ["chunk_0"]},
+  {"question": "What is the report ID?", "relevant_chunks": ["chunk_0"]},
+  {"question": "What is the HbA1c trend?", "relevant_chunks": ["chunk_1"]},
+  {"question": "What was the HbA1c in June 2026?", "relevant_chunks": ["chunk_1"]},
+  {"question": "What is the recommended follow-up?", "relevant_chunks": ["chunk_1"]},
+  {"question": "What is the vitamin B12 recommendation?", "relevant_chunks": ["chunk_1"]}
+]

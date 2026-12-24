@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  lab-report-rag:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./chroma_db:/app/chroma_db
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python -m src.eval
